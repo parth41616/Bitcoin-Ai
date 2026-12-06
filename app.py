@@ -56,7 +56,7 @@ def fmt(v):
     except: return "--"
 
 # 🔴 અહીં તમારી નવી API કી પેસ્ટ કરો
-API_KEY = "YOUR_NEW_API_KEY_HERE"
+API_KEY = "4c470e5fed854bbaa4b4c3a38a11499e"
 
 @st.cache_data(ttl=120)  # 2 મિનિટ કેશ
 def fetch_btc_data():
